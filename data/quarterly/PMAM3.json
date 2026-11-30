@@ -4,7 +4,7 @@
   "issuer_name": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
   "cnpj": "60398369000479",
   "cvm_code": "9393",
-  "updated_at": "2026-11-23T20:20:09.997460+00:00",
+  "updated_at": "2026-11-30T21:30:28.090942+00:00",
   "interim_financials": [
     {
       "reference_date": "2025-03-31",
@@ -96,6 +96,26 @@
       "net_income_year_to_date": -373375000.0,
       "equity": -7811244000.0,
       "cash_and_equivalents": 5402000.0,
+      "source": {
+        "provider": "CVM Dados Abertos",
+        "dataset": "ITR - Informações Trimestrais",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip"
+      },
+      "notes": [
+        "Valores do ITR consolidado foram normalizados para BRL.",
+        "Resultado identificado como acumulado no exercício; não foi convertido em trimestre isolado."
+      ]
+    },
+    {
+      "reference_date": "2026-09-30",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "period_type": "year_to_date",
+      "accounting_profile": "non_financial",
+      "revenue_year_to_date": 444467000.0,
+      "net_income_year_to_date": 5033104000.0,
+      "equity": -2389011000.0,
+      "cash_and_equivalents": 11225000.0,
       "source": {
         "provider": "CVM Dados Abertos",
         "dataset": "ITR - Informações Trimestrais",
